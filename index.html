@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的作品集</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="header-left">
+                <h1 class="logo">MyPortfolio</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html" class="active">首頁</a></li>
+                    <li><a href="about.html">關於</a></li>
+                    <li><a href="projects.html">專案</a></li>
+                </ul>
+            </nav>
+            <div class="header-right">
+                <button id="themeToggle" class="theme-toggle" aria-label="切換深色模式">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title">歡迎來到我的作品集</h1>
+                <p class="hero-subtitle">探索我的專案與技能</p>
+                <a href="#projects" class="btn btn-primary">查看專案</a>
+            </div>
+        </section>
+
+        <!-- About Section (簡短版本) -->
+        <section class="about-preview">
+            <h2>關於我</h2>
+            <p>我是一位網頁開發者，熱愛創建響應式且美觀的網站。擁有豐富的前端開發經驗，專長於HTML、CSS和JavaScript。</p>
+            <a href="about.html" class="btn btn-secondary">了解更多</a>
+        </section>
+
+        <!-- Projects Section (簡短版本) -->
+        <section id="projects" class="projects-preview">
+            <h2>最新專案</h2>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/300x200?text=專案+1" alt="專案1">
+                    </div>
+                    <div class="project-info">
+                        <h3>響應式個人網站</h3>
+                        <p>使用HTML5、CSS3和JavaScript開發的響應式個人網站，支持深色模式。</p>
+                        <div class="project-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/300x200?text=專案+2" alt="專案2">
+                    </div>
+                    <div class="project-info">
+                        <h3>任務管理應用</h3>
+                        <p>功能齊全的待辦事項應用，支持新增、編輯和刪除任務，數據本地存儲。</p>
+                        <div class="project-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">LocalStorage</span>
+                            <span class="tag">UI/UX</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="https://via.placeholder.com/300x200?text=專案+3" alt="專案3">
+                    </div>
+                    <div class="project-info">
+                        <h3>天氣預報網站</h3>
+                        <p>集成天氣API的網站，顯示當前天氣和7天預報，支持多城市切換。</p>
+                        <div class="project-tags">
+                            <span class="tag">API集成</span>
+                            <span class="tag">天氣數據</span>
+                            <span class="tag">地理位置</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <a href="projects.html" class="btn btn-primary" style="margin-top: 2rem;">查看所有專案</a>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills">
+            <h2>技能</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <h3>前端開發</h3>
+                    <p>HTML5, CSS3, JavaScript, 響應式設計</p>
+                </div>
+                <div class="skill-item">
+                    <h3>工具</h3>
+                    <p>Git, VS Code, 瀏覽器開發者工具</p>
+                </div>
+                <div class="skill-item">
+                    <h3>其他</h3>
+                    <p>SEO優化, 可訪問性, 性能優化</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 MyPortfolio. 保留所有權利。</p>
+            <div class="footer-links">
+                <a href="#" target="_blank">GitHub</a>
+                <a href="#" target="_blank">LinkedIn</a>
+                <a href="#" target="_blank">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

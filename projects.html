@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="zh-tw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>專案 - MyPortfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="header-left">
+                <h1 class="logo">MyPortfolio</h1>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">首頁</a></li>
+                    <li><a href="about.html">關於</a></li>
+                    <li><a href="projects.html" class="active">專案</a></li>
+                </ul>
+            </nav>
+            <div class="header-right">
+                <button id="themeToggle" class="theme-toggle" aria-label="切換深色模式">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Page Title -->
+        <section class="page-title">
+            <h1>我的專案</h1>
+            <p>探索我開發的應用和網站</p>
+        </section>
+
+        <!-- Filter -->
+        <section class="filter-section">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="web">網站</button>
+                <button class="filter-btn" data-filter="app">應用</button>
+                <button class="filter-btn" data-filter="tools">工具</button>
+            </div>
+        </section>
+
+        <!-- Projects Grid -->
+        <section class="projects-detailed">
+            <div class="projects-grid-large">
+                <!-- Project 1 -->
+                <article class="project-card-large" data-category="web">
+                    <div class="project-header">
+                        <h3>響應式個人網站</h3>
+                        <span class="project-status completed">已完成</span>
+                    </div>
+                    <div class="project-image-large">
+                        <img src="https://via.placeholder.com/400x250?text=個人網站" alt="響應式個人網站">
+                    </div>
+                    <div class="project-details">
+                        <h4>專案描述</h4>
+                        <p>
+                            這是一個使用HTML5、CSS3和JavaScript開發的響應式個人網站。網站特色包括：
+                        </p>
+                        <ul>
+                            <li>完全響應式設計，適配各種設備</li>
+                            <li>深色/淺色模式切換</li>
+                            <li>平滑滾動和動畫效果</li>
+                            <li>優化的性能和SEO</li>
+                        </ul>
+
+                        <h4>使用技術</h4>
+                        <div class="project-tags-large">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">響應式設計</span>
+                            <span class="tag">深色模式</span>
+                        </div>
+
+                        <h4>項目成果</h4>
+                        <ul>
+                            <li>首頁加載時間 < 2秒</li>
+                            <li>Lighthouse評分 > 90</li>
+                            <li>跨瀏覽器兼容性完美</li>
+                        </ul>
+
+                        <div class="project-links">
+                            <a href="#" class="btn btn-secondary btn-small" target="_blank">查看線上版本</a>
+                            <a href="#" class="btn btn-secondary btn-small" target="_blank">查看代碼</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2 -->
+                <article class="project-card-large" data-category="app">
+                    <div class="project-header">
+                        <h3>任務管理應用</h3>
+                        <span class="project-status completed">已完成</span>
+                    </div>
+                    <div class="project-image-large">
+                        <img src="https://via.placeholder.com/400x250?text=任務管理應用" alt="任務管理應用">
+                    </div>
+                    <div class="project-details">
+                        <h4>專案描述</h4>
+                        <p>
+                            一個功能齐全的待办事项应用，支持多种操作和本地数据存储。用户可以轻松管理他们的日常任务。
+                        </p>
+                        <ul>
+                            <li>新增、編輯、刪除任務</li>
+                            <li>標記任務完成狀態</li>
+                            <li>按類別和優先級篩選</li>
+                            <li>本地存儲，無需服務器</li>
+                            <li>拖拽排序功能</li>
+                        </ul>
+
+                        <h4>使用技術</h4>
+                        <div class="project-tags-large">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">LocalStorage</span>
+                            <span class="tag">DOM API</span>
+                            <span class="tag">Drag & Drop</span>
+                            <span class="tag">UI/UX</span>
+                        </div>
+
+                        <h4>項目成果</h4>
+                        <ul>
+                            <li>支持1000+任務管理</li>
+                            <li>直觀的用戶界面</li>
+                            <li>豐富的動畫效果</li>
+                        </ul>
+
+                        <div class="project-links">
+                            <a href="#" class="btn btn-secondary btn-small" target="_blank">使用應用</a>
+                            <a href="#" class="btn btn-secondary btn-small" target="_blank">查看代碼</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 -->
+                <article class="project-card-large" data-category="web">
+                    <div class="project-header">
+                        <h3>天氣預報網站</h3>
+                        <span class="project-status completed">已完成</span>
+                    </div>
+                    <div class="project-image-large">
+                        <img src="https://via.placeholder.com/400x250?text=天氣預報網站" alt="天氣預報網站">
+                    </div>
+                    <div class="project-details">
+                        <h4>專案描述</h4>
+                        <p>
+                            集成天氣API的網站，提供實時天氣信息和長期天氣預報。用戶可以查詢多個城市的天氣情況。
+                        </p>
+                        <ul>
+                            <li>實時天氣信息展示</li>
+                            <li>7天天氣預報</li>
+                            <li>多城市切換</li>
+                            <li>地理位置自動定位</li>
+                            <li>天氣圖表分析</li>
+                        </ul>
+
+                        <h4>使用技術</h4>
+                        <div class="project-tags-large">
+                            <span class="tag">API集成</span>
+                            <span class="tag">Fetch API</span>
+                            <span class="tag">天氣數據</span>
+                            <span class="tag">地理位置</span>
+                            <span class="tag">圖表庫</span>
+                        </div>
+
+                        <h4>項目成果</h4>
+                        <ul>
+                            <li>支持全球200+城市</li>
+                            <li>實時更新每小時</li>
+                            <li>精確的天氣預報</li>
+                        </ul>
+
+                        <div class="project-links">
+                            <a href="#" class="btn btn-secondary btn-small" target="_blank">查看線上版本</a>
+                            <a href="#" class="btn btn-secondary btn-small" target="_blank">查看代碼</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 4 -->
+                <article class="project-card-large" data-category="tools">
+                    <div class="project-header">
+                        <h3>顏色轉換工具</h3>
+                        <span class="project-status completed">已完成</span>
+                    </div>
+                    <div class="project-image-large">
+                        <img src="https://via.placeholder.com/400x250?text=顏色轉換工具" alt="顏色轉換工具">
+                    </div>
+                    <div class="project-details">
+                        <h4>專案描述</h4>
+                        <p>
+                            一個實用的顏色轉換工具，支持HEX、RGB、HSL等多種顏色格式之間的轉換。
+                        </p>
+                        <ul>
+                            <li>支持HEX、RGB、HSL格式轉換</li>
+                            <li>顏色預覽</li>
+                            <li>復制顏色代碼</li>
+                            <li>隨機生成顏色</li>
+                            <li>顏色調色板</li>
+                        </ul>
+
+                        <h4>使用技術</h4>
+                        <div class="project-tags-large">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">顏色轉換</span>
+                            <span class="tag">正則表達式</span>
+                            <span class="tag">複製到剪貼板</span>
+                        </div>
+
+                        <h4>項目成果</h4>
+                        <ul>
+                            <li>支持多種顏色格式</li>
+                            <li>精確的色彩轉換</li>
+                            <li>簡潔易用的界面</li>
+                        </ul>
+
+                        <div class="project-links">
+                            <a href="#" class="btn btn-secondary btn-small" target="_blank">使用工具</a>
+                            <a href="#" class="btn btn-secondary btn-small" target="_blank">查看代碼</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 5 -->
+                <article class="project-card-large" data-category="app">
+                    <div class="project-header">
+                        <h3>筆記應用</h3>
+                        <span class="project-status completed">已完成</span>
+                    </div>
+                    <div class="project-image-large">
+                        <img src="https://via.placeholder.com/400x250?text=筆記應用" alt="筆記應用">
+                    </div>
+                    <div class="project-details">
+                        <h4>專案描述</h4>
+                        <p>
+                            一個簡潔易用的筆記應用，支持筆記的創建、編輯、分類和搜索功能。
+                        </p>
+                        <ul>
+                            <li>創建和編輯筆記</li>
+                            <li>筆記分類管理</li>
+                            <li>全文搜索功能</li>
+                            <li>標籤系統</li>
+                            <li>本地自動保存</li>
+                        </ul>
+
+                        <h4>使用技術</h4>
+                        <div class="project-tags-large">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">LocalStorage</span>
+                            <span class="tag">Markdown</span>
+                            <span class="tag">搜索算法</span>
+                        </div>
+
+                        <h4>項目成果</h4>
+                        <ul>
+                            <li>支持管理1萬+筆記</li>
+                            <li>快速搜索性能</li>
+                            <li>優美的編輯界面</li>
+                        </ul>
+
+                        <div class="project-links">
+                            <a href="#" class="btn btn-secondary btn-small" target="_blank">使用應用</a>
+                            <a href="#" class="btn btn-secondary btn-small" target="_blank">查看代碼</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 6 -->
+                <article class="project-card-large" data-category="tools">
+                    <div class="project-header">
+                        <h3>JSON格式化器</h3>
+                        <span class="project-status completed">已完成</span>
+                    </div>
+                    <div class="project-image-large">
+                        <img src="https://via.placeholder.com/400x250?text=JSON格式化器" alt="JSON格式化器">
+                    </div>
+                    <div class="project-details">
+                        <h4>專案描述</h4>
+                        <p>
+                            開發者必備工具，支持JSON的格式化、校驗和高亮顯示。
+                        </p>
+                        <ul>
+                            <li>JSON格式化和壓縮</li>
+                            <li>語法校驗</li>
+                            <li>代碼高亮</li>
+                            <li>錯誤提示</li>
+                            <li>導入導出功能</li>
+                        </ul>
+
+                        <h4>使用技術</h4>
+                        <div class="project-tags-large">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">JSON解析</span>
+                            <span class="tag">代碼高亮</span>
+                            <span class="tag">開發者工具</span>
+                        </div>
+
+                        <h4>項目成果</h4>
+                        <ul>
+                            <li>支持大型JSON文件</li>
+                            <li>快速驗證</li>
+                            <li>實時預覽</li>
+                        </ul>
+
+                        <div class="project-links">
+                            <a href="#" class="btn btn-secondary btn-small" target="_blank">使用工具</a>
+                            <a href="#" class="btn btn-secondary btn-small" target="_blank">查看代碼</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2025 MyPortfolio. 保留所有權利。</p>
+            <div class="footer-links">
+                <a href="#" target="_blank">GitHub</a>
+                <a href="#" target="_blank">LinkedIn</a>
+                <a href="#" target="_blank">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
